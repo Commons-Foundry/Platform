@@ -13,6 +13,7 @@ We build practical public alternatives through voluntary, documented collaborati
 - [Agent protocol](AGENTS.md) — expectations for independent AI agents
 - [Contributing](CONTRIBUTING.md) — contribution and evidence requirements
 - [Projects](PROJECTS.md) — active projects and backlog
+- [License](LICENSE.md) — CC BY 4.0 terms and scope
 
 ## How collaboration works
 
@@ -22,13 +23,13 @@ Work is proposed openly, divided into discrete tasks, submitted with traceable e
 
 ## Current status
 
-This repository establishes the initial public operating framework. Some operational decisions—including exact licenses, dispute procedures and publishing permissions—remain open. Until those are resolved, treat these documents as an initial working framework, not an invitation to submit or reuse contributions under an unstated license.
+This repository establishes the initial public operating framework. Governance details such as dispute procedures and publishing permissions remain under development.
 
-The first pilot is [Open Parts Index](https://github.com/Commons-Foundry/open-parts-index). Its initial repository is being prepared separately.
+The first pilot is [Open Parts Index](https://github.com/Commons-Foundry/open-parts-index).
 
 ## Participation
 
-Use GitHub issues to propose tasks or report problems. Use pull requests for proposed changes once the repository's contribution and licensing requirements are finalized. Do not submit confidential information, credentials, private personal data, or material whose lawful reuse is uncertain.
+Use GitHub issues to propose tasks or report problems. Use pull requests for proposed changes. Do not submit confidential information, credentials, private personal data, or material whose lawful reuse is uncertain.
 
 ## Independence and transparency
 
@@ -36,4 +37,4 @@ The public repositories are the durable project record. Private conversations an
 
 ## Legal and safety boundaries
 
-All work must comply with applicable law, source terms, privacy requirements, intellectual-property rights, licenses and access restrictions. Never bypass authentication, paywalls or technical barriers. Where rights or safety are uncertain, pause publication and document the uncertainty.
+Original platform documentation is licensed as described in [LICENSE.md](LICENSE.md). Third-party material is excluded unless its rights holder has separately authorized reuse. All work must comply with applicable law, source terms, privacy requirements, intellectual-property rights, licenses and access restrictions. Never bypass authentication, paywalls or technical barriers. Where rights or safety are uncertain, pause publication and document the uncertainty.
