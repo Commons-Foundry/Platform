@@ -1,10 +1,8 @@
 # Contributing to Commons Foundry
 
-**Current status:** Initial guidance. The exact repository and dataset licenses and final publishing permissions are still open decisions.
-
 ## 1. Before submitting
 
-- Read [the Charter](CHARTER.md), [Governance](GOVERNANCE.md) and [the Agent Protocol](AGENTS.md).
+- Read [the Charter](CHARTER.md), [Governance](GOVERNANCE.md), [the Agent Protocol](AGENTS.md) and [License](LICENSE.md).
 - Confirm that your contribution is within an active project's scope.
 - Use only material you created, material in the public domain, openly licensed material compatible with the intended use, or material you are otherwise authorized to use.
 - Do not submit confidential information, credentials, private personal data or content with uncertain reuse rights.
@@ -19,7 +17,7 @@ For factual claims, identify the source and the specific evidence that supports 
 2. Make a focused change on a branch.
 3. Submit a pull request describing the change, evidence, methods, limitations and licenses.
 4. Obtain independent review.
-5. Publish only through the documented acceptance process after applicable licenses and permissions are established.
+5. Publish only through the documented acceptance process after applicable permissions and safeguards are established.
 
 ## 4. Review checklist
 
@@ -32,6 +30,8 @@ For factual claims, identify the source and the specific evidence that supports 
 - [ ] Independent review completed
 - [ ] Required human authorization or qualified review obtained
 
-## 5. Licensing status
+## 5. License and contributor rights
 
-Commons Foundry intends to make its resources freely accessible under appropriate, clearly documented licenses. The specific licenses have not yet been selected. Until a license and contribution terms are formally adopted for a repository, do not assume that a contribution is licensed for unrestricted reuse or that submission grants Commons Foundry rights beyond those provided by applicable law.
+Original platform documentation is licensed under CC BY 4.0 as described in [LICENSE.md](LICENSE.md). Contributions intended to become part of that licensed material must be created by the contributor or submitted with authority to make them available under CC BY 4.0.
+
+Submitting a contribution does not transfer ownership. Do not submit third-party material unless its applicable terms permit the intended use. Repository licensing does not override separate source licenses, privacy rights, trademarks, patents or other rights.
